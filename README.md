@@ -1,16 +1,40 @@
-## Hi there 👋
+# Yo, I'm BostonCrawford
 
-<!--
-**BostonCrawford/BostonCrawford** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer. Stay curious.
 
-Here are some ideas to get you started:
+I'm a web developer. Probably reading docs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Fun fact
+
+- ⚡ I once fixed a bug by deleting code.
+
+## On my radar
+
+- APIs
+- side projects
+- APIs
+
+## What I'm up to
+
+- 🔨 Building a weekend experiment
+- 🧪 Exploring distributed systems
+
+## Quick intro
+
+- 🗣️ Conversational Slovak
+- 💬 Ask me about open source
+
+## Beyond code
+
+- Never far from piano
+- Always up for a good book recommendation
+
+## Tech I use
+
+- Lua
+- C & Linux
+- Dart
+- Python & FastAPI
+- TypeScript, React & Node.js
+
+_That's all for now — have a great day._
